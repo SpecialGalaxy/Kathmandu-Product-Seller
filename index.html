@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kathmandu Product Seller House</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <div class="token">Token: _______</div>
+    <button id="loginBtn" class="btn">Log in / Sign up</button>
+</header>
+
+<h1 class="title">Kathmandu Product Seller House</h1>
+
+<section class="products" id="productGrid">
+    <!-- JS will fill product boxes -->
+</section>
+
+<div class="filter-buttons">
+    <button class="filter-btn" onclick="filterProducts('product')">Product</button>
+    <button class="filter-btn" onclick="filterProducts('clothing')">Clothing</button>
+    <button class="filter-btn" onclick="filterProducts('other')">Other</button>
+</div>
+
+<!-- OWNER PANEL -->
+<section id="ownerPanel" class="owner-panel hidden">
+    <h2>Owner:</h2>
+    <p class="owner-email">bisheshhamal81@gmail.com</p>
+
+    <div class="post-box">
+        <label>Photo</label>
+        <input type="file" id="photoUpload">
+
+        <label>Video</label>
+        <input type="file" id="videoUpload">
+
+        <input type="text" id="titleInput" placeholder="Title">
+        <input type="text" id="descInput" placeholder="Description">
+        <input type="number" id="priceInput" placeholder="Product price">
+        <input type="text" id="tokenInput" placeholder="Token">
+
+        <button class="post-btn" onclick="postProduct()">Post</button>
+    </div>
+</section>
+
+<!-- BUY FORM -->
+<section class="buy-section">
+    <h2>If the user wants any product to buy, fill this form</h2>
+
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <input type="text" placeholder="Location">
+    <input type="text" placeholder="Contact Number">
+
+    <div class="qr-box">QR Code</div>
+    <button class="buy-btn">BUY</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
